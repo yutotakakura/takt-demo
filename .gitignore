@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+
+# TAKT が生成する実行成果物(レポート・ログ・イベント)
+.takt/runs/
+.takt/logs/
+.takt/events/
